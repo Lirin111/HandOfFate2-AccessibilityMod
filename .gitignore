@@ -1,0 +1,11 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+bin/
+obj/
+*.dll
+*.pdb
+
+# Release files
+*.zip
