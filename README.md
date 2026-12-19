@@ -68,14 +68,14 @@ A comprehensive accessibility modification for Hand of Fate 2 that adds full scr
 
 ### Prerequisites
 - Hand of Fate 2 (Steam version)
-- MelonLoader v0.6.1 (Open Beta)
+- MelonLoader v0.6.5 (Open Beta), the version this mod is tested with
 
 ### Step 1: Install MelonLoader
 
-1. Download MelonLoader v0.6.1 (Open Beta) from the [official MelonLoader website](https://melonwiki.xyz/)
+1. Download MelonLoader v0.6.5 (Open Beta) from the [official MelonLoader website](https://melonwiki.xyz/)
 2. Run the MelonLoader installer
 3. When prompted, select your Hand of Fate 2 installation directory (usually `C:\Program Files (x86)\Steam\steamapps\common\Hand of Fate 2`)
-4. **Important**: During installation, select **MelonLoader v0.6.1 (Open Beta)** from the version dropdown
+4. **Important**: During installation, select **MelonLoader v0.6.5 (Open Beta)** from the version dropdown
 5. Complete the installation
 
 ### Step 2: Install the Accessibility Mod
@@ -135,7 +135,7 @@ This mod is provided as-is for personal use. Hand of Fate 2 is the property of D
 
 ---
 
-**Version**: 1.0
+**Version**: 1.4.0
 **Release Date**: December 24, 2024
-**Last Updated**: December 24, 2024
+**Last Updated**: March 7, 2026
 
