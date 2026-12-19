@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Lirin111/LirinsWorkshop/main/catalog/workshop.schema.json",
+  "schemaVersion": 1,
+  "id": "hand-of-fate-2-accessibility",
+  "name": "Hand of Fate 2 Accessibility",
+  "gameName": "Hand of Fate 2",
+  "repo": "HandOfFate2-AccessibilityMod",
+  "description": {
+    "en": "Full screen reader support, audio cues and better navigation in Hand of Fate 2 for blind and visually impaired players. MelonLoader is installed automatically.",
+    "pl": "Pełna obsługa czytnika ekranu, sygnały dźwiękowe i lepsza nawigacja w Hand of Fate 2 dla osób niewidomych i słabowidzących. MelonLoader instaluje się automatycznie.",
+    "fr": "Prise en charge complète du lecteur d'écran, repères sonores et meilleure navigation dans Hand of Fate 2 pour les joueurs aveugles et malvoyants. MelonLoader est installé automatiquement.",
+    "zh-Hant": "為全盲與視障玩家在《命運之手 2》中加入完整的螢幕閱讀器支援、音效提示與更好的導覽。MelonLoader 會自動安裝。"
+  },
+  "stores": {
+    "steam": [
+      "456670"
+    ],
+    "gog": [
+      "1819469826"
+    ],
+    "epic": []
+  },
+  "gameCheck": {
+    "anyOf": [
+      [
+        "Hand of Fate 2.exe"
+      ]
+    ]
+  },
+  "gameExe": "Hand of Fate 2.exe",
+  "asset": {
+    "include": [
+      "HandOfFate2_Accessibility_Mod_*.zip",
+      "*.zip"
+    ],
+    "exclude": []
+  },
+  "install": {
+    "type": "files",
+    "files": [
+      {
+        "from": "Mods/HandOfFate2_AccessibilityMod.dll",
+        "to": "Mods/"
+      },
+      {
+        "from": "*.dll",
+        "to": ""
+      }
+    ],
+    "stripTopFolder": true
+  },
+  "loader": {
+    "name": "MelonLoader",
+    "version": "0.6.5",
+    "architecture": "auto",
+    "included": false
+  },
+  "installedCheck": {
+    "files": [
+      "Mods/HandOfFate2_AccessibilityMod.dll"
+    ],
+    "knownHashes": [
+      {
+        "file": "Mods/HandOfFate2_AccessibilityMod.dll",
+        "sha256": "d7a07bf1b1ef65a83b836de748c9e7c3685e00cab84e9c7c2b0198c1bf84bc31",
+        "version": "1.4.0"
+      },
+      {
+        "file": "Mods/HandOfFate2_AccessibilityMod.dll",
+        "sha256": "a3548f7fde7d457f60bb25cf84293b6115181d02198a61fbbd19faac8009890e",
+        "version": "1.3.0"
+      },
+      {
+        "file": "Mods/HandOfFate2_AccessibilityMod.dll",
+        "sha256": "d2a871196126c1d24b418a4e391087b08a5f18fc7e3bcc1e56641241e3c1aa07",
+        "version": "1.2.1"
+      },
+      {
+        "file": "Mods/HandOfFate2_AccessibilityMod.dll",
+        "sha256": "27729f2bf2c599a5d2c43f2deecb6806b09fdb2c83fb27e9a8236bdd919c23db",
+        "version": "1.2.0"
+      }
+    ]
+  },
+  "processNames": [
+    "Hand of Fate 2"
+  ]
+}
